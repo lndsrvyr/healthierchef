@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "purpose": "Prompt catalog for the generated aerial hero images used by the location pages. Prompts intentionally name recognizable points of interest so each scene has a specific sense of place.",
+  "style": "cinematic, realistic aerial travel photograph, natural daylight, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI",
+  "locations": [
+    {
+      "slug": "albany-ny",
+      "assetKey": "location_albany_ny",
+      "location": "Albany, New York",
+      "pois": ["New York State Capitol", "Empire State Plaza", "Hudson River"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Albany, New York, with the New York State Capitol and Empire State Plaza clearly recognizable in the middle distance, the Hudson River visible beyond the city, mature Capital Region trees and neighborhoods in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "loudonville-ny",
+      "assetKey": "location_loudonville_ny",
+      "location": "Loudonville, New York",
+      "pois": ["Loudonville Historic District", "Shaker Creek", "Albany Pine Bush"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Loudonville, New York, with the Loudonville Historic District's tree-lined estates, Shaker Creek, and the nearby Albany Pine Bush landscape suggested as recognizable landmarks, calm suburban streets and mature canopy in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "colonie-ny",
+      "assetKey": "location_colonie_ny",
+      "location": "Colonie, New York",
+      "pois": ["The Crossings Park", "Mohawk River", "Albany International Airport"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Colonie, New York, featuring The Crossings Park's green paths, the Mohawk River, and the Albany International Airport area as recognizable points of interest, a refined Capital Region suburban landscape in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "east-greenbush-ny",
+      "assetKey": "location_east_greenbush_ny",
+      "location": "East Greenbush, New York",
+      "pois": ["Hampton Manor Lake", "Hudson River", "East Greenbush Town Park"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of East Greenbush, New York, with Hampton Manor Lake, the Hudson River, and East Greenbush Town Park represented as recognizable local points of interest, rolling residential streets and wooded Rensselaer County landscape in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "country-knolls-ny",
+      "assetKey": "location_country_knolls_ny",
+      "location": "Country Knolls, New York",
+      "pois": ["Country Knolls neighborhood", "Mohawk River", "Vischer Ferry Nature and Historic Preserve"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Country Knolls, New York, with the Country Knolls neighborhood, the Mohawk River, and Vischer Ferry Nature and Historic Preserve as recognizable local points of interest, Saratoga County trees and quiet roads in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "saratoga-springs-ny",
+      "assetKey": "location_saratoga_springs_ny",
+      "location": "Saratoga Springs, New York",
+      "pois": ["Saratoga Race Course", "Congress Park", "Saratoga Performing Arts Center"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Saratoga Springs, New York, with Saratoga Race Course, Congress Park, and Saratoga Performing Arts Center clearly recognizable across a leafy historic city, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "niskayuna-ny",
+      "assetKey": "location_niskayuna_ny",
+      "location": "Niskayuna, New York",
+      "pois": ["Mohawk River", "Blatnick Park", "Niskayuna Rail Trail"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Niskayuna, New York, with the Mohawk River, Blatnick Park, and the Niskayuna Rail Trail represented as recognizable points of interest, quiet tree-lined neighborhoods and river greenway in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "clifton-park-ny",
+      "assetKey": "location_clifton_park_ny",
+      "location": "Clifton Park, New York",
+      "pois": ["The Crossings Park", "Vischer Ferry Nature and Historic Preserve", "Mohawk River"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Clifton Park, New York, with The Crossings Park, Vischer Ferry Nature and Historic Preserve, and the Mohawk River visible as recognizable points of interest, a polished Saratoga County landscape of neighborhoods, fields, and mature trees, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "bethlehem-ny",
+      "assetKey": "location_bethlehem_ny",
+      "location": "Bethlehem, New York",
+      "pois": ["Corning Preserve", "Hudson River", "Henry Hudson Park"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Bethlehem, New York, with Corning Preserve, the Hudson River, and Henry Hudson Park as recognizable points of interest, a green Albany County landscape of riverfront, village streets, and mature trees in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "great-barrington-ma",
+      "assetKey": "location_great_barrington_ma",
+      "location": "Great Barrington, Massachusetts",
+      "pois": ["Monument Mountain", "Housatonic River", "historic Main Street"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Great Barrington, Massachusetts, with Monument Mountain, the Housatonic River, and historic Main Street clearly recognizable across the Berkshire landscape, layered hills and a charming town center in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "manchester-vt",
+      "assetKey": "location_manchester_vt",
+      "location": "Manchester, Vermont",
+      "pois": ["Mount Equinox", "Battenkill River", "historic village church and marble sidewalks"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Manchester, Vermont, with Mount Equinox, the Battenkill River, and the historic village with its white church steeple and marble sidewalks clearly recognizable in the Green Mountains valley, layered forested hills and a charming village center in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "rhinebeck-ny",
+      "assetKey": "location_rhinebeck_ny",
+      "location": "Rhinebeck, New York",
+      "pois": ["Rhinebeck Aerodrome", "Dutchess County Fairgrounds", "Hudson River"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Rhinebeck, New York, with Rhinebeck Aerodrome, Dutchess County Fairgrounds, and the Hudson River represented as recognizable points of interest, Hudson Valley farms, historic town streets, and broad green landscape in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "schenectady-ny",
+      "assetKey": "location_schenectady_ny",
+      "location": "Schenectady, New York",
+      "pois": ["Proctors Theatre district", "Stockade Historic District", "Mohawk River"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Schenectady, New York, with the Proctors Theatre district, Stockade Historic District, and Mohawk River clearly recognizable across the city, historic brick neighborhoods and leafy river edge in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    },
+    {
+      "slug": "troy-ny",
+      "assetKey": "location_troy_ny",
+      "location": "Troy, New York",
+      "pois": ["Troy Waterfront Farmers Market", "Rensselaer Polytechnic Institute", "Hudson River"],
+      "prompt": "Create a cinematic, realistic aerial travel photograph of Troy, New York, with the Troy Waterfront Farmers Market area, Rensselaer Polytechnic Institute, and the Hudson River clearly recognizable across the historic city, textured brick streets and riverfront in the foreground, natural late-afternoon light, warm restrained color grade, editorial hospitality brand, 16:9 composition, leave darker negative space on the left for white headline copy, no text, logos, watermark, map labels, or UI."
+    }
+  ]
+}

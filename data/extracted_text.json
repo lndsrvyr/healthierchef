@@ -1,0 +1,117 @@
+{
+  "header": {
+    "nav_left": "Glowing for Health",
+    "site_title": "Healthier Chef",
+    "subtitle": "Holistic Skin Services NYC",
+    "nav_items": ["HOME", "SHOP", "OUR WORK", "ABOUT", "CONTACT"]
+  },
+  "hero": {
+    "title": "Healthier Chef",
+    "subtitle": "Private Chef Services & Holistic Cooking",
+    "layout": {
+      "alignment": "center",
+      "padding": "48px",
+      "font_family_heading": "Playfair Display (inferred)",
+      "font_size_heading": "40px (inferred)"
+    }
+  },
+  "sections": [
+    {
+      "id": "philosophy",
+      "layout": "two-column",
+      "left": {
+        "heading": "My Philosophy",
+        "body": "Healthier Chef is a private chef and holistic cooking practice emphasizing whole-food, seasonal menus and mindful preparation to support energy and digestion."
+      },
+      "right": {
+        "heading": "Why eat foods that are natural and organic?",
+        "body": "Natural, seasonal ingredients support digestion and long-term vitality. An organic, farm-forward approach prioritizes flavor, nutrient density, and mindful cooking—producing meals that nourish the body and mind."
+      }
+    },
+    {
+      "id": "services",
+      "heading": "Services & Offerings",
+      "layout": "grid",
+      "grid_columns": 2
+    },
+    {
+      "id": "testimonials",
+      "heading": "Client Stories",
+      "items_inferred": [
+        {"name": "Maya R.", "quote": "Healthier Chef's meals transformed my energy — nourishing, thoughtful, and delicious."},
+        {"name": "Lena P.", "quote": "A holistic cooking approach that listens to the whole person; my meals are more balanced now."},
+        {"name": "Karen S.", "quote": "Professional, nourishing, and so kind. I recommend the seasonal recipes to everyone."}
+      ]
+    },
+    {
+      "id": "blog",
+      "heading": "Holistic Recipes & Blog"
+    },
+    {
+      "id": "newsletter",
+      "heading": "Join our mailing list",
+      "cta": "Subscribe",
+      "note": "We send seasonal recipes, service updates, and event invitations."
+    }
+  ],
+  "grid_items": [
+    {"icon":"🍃","title":"Organic skincare consultation","description":"Personalized assessments and ritual plans using botanical products."},
+    {"icon":"🌿","title":"Holistic nutrition guidance","description":"Food-first plans to support skin, energy, and digestion."},
+    {"icon":"🥗","title":"Plant based meal prep","description":"Seasonal, nourishing meals for weekly pickup or delivery."},
+    {"icon":"👩‍🍳","title":"Private chef services","description":"In-home menu planning and chef-prepared meals."},
+    {"icon":"💧","title":"Detox meal plans","description":"Gentle, thoughtful protocols to reset and rebalance."},
+    {"icon":"✨","title":"Skin rejuvenation programs","description":"Multi-week regimens combining nutrition and topical care."},
+    {"icon":"📖","title":"Seasonal organic recipes","description":"Curated dishes to align with the season and skin needs."},
+    {"icon":"🧘","title":"Wellness workshops","description":"Group classes on food, skin health, and mindful living."},
+    {"icon":"🪴","title":"Lifestyle consultations","description":"Routine design for sleep, movement, and stress reduction."},
+    {"icon":"🌸","title":"Herbal skincare","description":"Plant-based formulations for calming and renewal."},
+    {"icon":"💆","title":"Organic facial therapy","description":"Hands-on facials using clean, natural ingredients."},
+    {"icon":"🫶","title":"Mind-body wellness","description":"Integrated coaching for lasting lifestyle changes."}
+  ],
+  "footer": {
+    "left_lines": ["© Healthier Chef", "Holistic Skin Services NYC"],
+    "contacts": ["hello@handmadeorganic.com", "https://instagram.com/handmadeorganictelah"]
+  },
+  "ocr_text": {
+    "header_block": "Glowing for Health\nHealthier Chef\nHolistic Skin Services NYC\nHOME\nSHOP\nOUR WORK\nABOUT\nCONTACT",
+    "hero_block": "Healthier Chef\nHolistic Skin Services NYC",
+    "philosophy_left": "My Philosophy\nHealthier Chef is an organic food delivery and personal chef service providing whole food plant-based philosophy in New York City. Health-approved dishes from private food and holistic education designed to increase vitality and balance. Because real beauty begins in the body.",
+    "philosophy_right": "So why eat foods that are natural and organic?\nNatural ingredients support skin health, reduce toxins, and nourish from within. An organic lifestyle prioritizes whole foods, seasonal balance, and mindful preparation — all of which promote radiance, digestion, and resilient skin. When what you put in is wholesome, it shows on the surface.",
+    "services_cta": "Services & Offerings\nBook an Appointment",
+    "testimonials_block": "Testimonials\n\"Healthier Chef's meals and skin guidance transformed my energy. Gentle, thoughtful, and effective.\" — Maya R.\n\"A holistic approach that really listens to your needs. My skin has never looked better.\" — Lena P.\n\"Professional, nourishing, and so kind. I recommend the seasonal recipes to everyone.\" — Karen S.",
+    "blog_block": "Recipes & Blog\nSeasonal Citrus & Turmeric Salad\nSimple Oat & Herb Facial Steam",
+    "newsletter_block": "Join our mailing list\nEmail address\nSubscribe\nWe send seasonal recipes, service updates, and event invitations.",
+    "footer_block": "© Healthier Chef\nHolistic Skin Services NYC\nhello@handmadeorganic.com\nInstagram"
+  },
+  "visual_styles": {
+    "palette": {
+      "background": "#E7E7E5",
+      "section_bg": "#CFCFCB",
+      "accent": "#5E6F56",
+      "text": "#333333",
+      "muted": "#6C6C6C"
+    },
+    "typography": {
+      "headings": ["Playfair Display", "Libre Baskerville (fallback)"],
+      "body": ["Inter", "Open Sans (fallback)"],
+      "scale": {
+        "hero": "40px (inferred, desktop)",
+        "section_title": "20–28px (inferred)",
+        "body": "14–16px (inferred)"
+      }
+    },
+    "layout": {
+      "container_width": 1100,
+      "grid_columns": 2,
+      "gutter": 24,
+      "section_spacing": "large"
+    },
+    "icon_style": "monoline, botanical, thin-line, neutral palette, minimal"
+  },
+  "inferred_architecture": {
+    "recommended_stack": ["Next.js 14", "React", "TypeScript", "TailwindCSS", "Framer Motion"],
+    "forms": "Resend (recommended)",
+    "hosting": "Vercel"
+  },
+  "notes": "This file contains the structured visual analysis, OCR-extracted text, inferred typography, color palette, and grid/layout guidance to drive the reconstruction and asset generation phases."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "restaurant_menu",
+    "title": "Health-supportive weekly meal plans",
+    "description": "Ongoing, practical cooking designed to bring more ease and nourishment to real life."
+  },
+  {
+    "icon": "local_florist",
+    "title": "Flower-to-table dinner parties",
+    "description": "Seasonal food, flowers, and a beautiful table brought together for an evening worth lingering over."
+  },
+  {
+    "icon": "restaurant",
+    "title": "Year-round catering",
+    "description": "Flexible, seasonal cooking for gatherings, celebrations, and private occasions throughout the year."
+  },
+  {
+    "icon": "menu_book",
+    "title": "Retreats & classes",
+    "description": "A seasonal space for cooking, nourishment, gathering, and learning together."
+  }
+]

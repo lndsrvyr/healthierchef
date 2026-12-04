@@ -1,0 +1,47 @@
+{
+  "testimonials": [
+    {
+      "id": "judyj",
+      "authorName": "JudyJ",
+      "quote": "Handmade Organic more than lives up to its name.\n\nTelah is a fantastic chef and also extremely knowledgeable about food allergies, digestive issues, autoimmune conditions, and general wellness. She has mastered many approaches, synthesizing to best serve her clients, whose needs vary enormously.\n\nEvery stage of the process, from consulting, menu planning, shopping for ingredients, the actual cooking, and delivery, is done with special care. Every dish is prepared with loving intention and top-notch ingredients.\n\nThe portions are generous, easy to work with, and keep well. Each serving is delicious and feels deeply nurturing.\n\nTelah genuinely cares and is generous with her time, energy, and support, including sharing information and resources.\n\nFor special events, Handmade Organic offers especially beautiful desserts, in addition to a variety of savory dishes.\n\nI’m getting hungry just writing this testimonial!",
+      "organization": "",
+      "featured": true
+    },
+    {
+      "id": "stacey-platt",
+      "authorName": "Stacey Platt",
+      "quote": "I love Telah's food. We've been working together for more than a month, and she has yet to repeat a dish. When I cook, I prepare one or two vegetables. Telah's dishes contain a colorful bounty of a changing variety of vegetables. I'm eating so healthy and saving so much time in shopping and food prep.",
+      "organization": "Dwell Well"
+    },
+    {
+      "id": "anna-d",
+      "authorName": "Anna D",
+      "quote": "Telah's food has made a huge difference in our family's life. Her food is nutritious and delicious. She is professional and reliable and will work with you to figure out a menu that fits your needs and budget. Give her a try, you won't regret it!",
+      "organization": ""
+    },
+    {
+      "id": "sasha-cailleach",
+      "authorName": "Sasha Cailleach",
+      "quote": "Telah Quemere cooked for me a few years ago when I had a back injury and couldn't cook for myself, and the food was amazing. She made me special meals to support my healing - and delivered them to me! I so recommend her.",
+      "organization": ""
+    },
+    {
+      "id": "marilyn",
+      "authorName": "Marilyn",
+      "quote": "This past week's selections from you were delicious!\n\nI have been enjoying doing yard work and heading into the house after the day is finished, knowing that there is yummy, nutritious food waiting for us to heat up.\n\nThank you for well-balanced, carefully prepared plant-based meals!!!",
+      "organization": ""
+    },
+    {
+      "id": "carmen-a",
+      "authorName": "Carmen A",
+      "quote": "Telah Quemere has a flare for healthy and wonderfully tasting meals. She worked with me to gain an understanding of eating balanced meals and help me stay on track with my busy schedule.",
+      "organization": ""
+    },
+    {
+      "id": "suzanne",
+      "authorName": "Suzanne",
+      "quote": "Thank you to you both for an outstanding meal. Telah was a true professional and made a delicious dinner for us tonight. She obviously put in a lot of effort and thought into the meal, and it showed. She was also so friendly with our guests and made the dinner so special!",
+      "organization": "Allbooked Retreats"
+    }
+  ]
+}
