@@ -5,8 +5,14 @@
   "description": "Healthier Chef static editorial experience",
   "type": "module",
   "scripts": {
+    "dev": "node app.mjs",
+    "start": "node app.mjs",
+    "build": "node --check app.mjs && node --check server.js",
     "verify": "node scripts/verify.mjs",
     "test": "node --test scripts/*.test.mjs",
     "check": "npm run verify && npm test"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
   }
 }
