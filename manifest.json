@@ -1,0 +1,22 @@
+{
+  "name": "Healthier Chef",
+  "short_name": "Healthier Chef",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#17251c",
+  "theme_color": "#24372a",
+  "description": "Private chef experiences and seasonal organic meals by Healthier Chef.",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

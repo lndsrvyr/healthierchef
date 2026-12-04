@@ -1,0 +1,41 @@
+// Ensure aria attributes
+const btn = head.querySelector('button') || head;
+const id = 'col-body-' + Math.random().toString(36).slice(2,9);
+body.id = id;
+col.setAttribute('aria-expanded','true'); // default expanded on desktop; media query will present accordion
+btn.setAttribute('aria-controls', id);
+btn.setAttribute('aria-expanded','true');
+
+// click toggles only on small screens (CSS handles layout)
+head.addEventListener('click', (e)=>{
+  if(window.matchMedia('(max-width:800px)').matches){
+    const expanded = col.getAttribute('aria-expanded') === 'true';
+    col.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    // for smoother measured transitions you may set maxHeight explicitly (optional)
+    if(!expanded){
+      body.style.maxHeight = body.scrollHeight + 'px';
+    } else {
+      body.style.maxHeight = '0px';
+    }
+  }
+});
+
+// on window resize, reset inline height so CSS can control flow
+window.addEventListener('resize', ()=>{
+  if(window.matchMedia('(max-width:800px)').matches){
+    // collapsed state should reflect aria
+    if(col.getAttribute('aria-expanded') === 'true'){
+      body.style.maxHeight = body.scrollHeight + 'px';
+      btn.setAttribute('aria-expanded','true');
+    } else {
+      body.style.maxHeight = '0px';
+      btn.setAttribute('aria-expanded','false');
+    }
+  } else {
+    // remove inline max-height for desktop (let CSS show everything)
+    body.style.maxHeight = '';
+    col.setAttribute('aria-expanded','true');
+    btn.setAttribute('aria-expanded','true');
+  }
+}, {passive:true});

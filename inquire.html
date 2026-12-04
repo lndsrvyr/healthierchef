@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Start an Inquiry | Healthier Chef</title>
+  <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="assets/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/globals.css"><link rel="stylesheet" href="styles/site.css">
+<!-- seo --><meta name="description" content="Ask Healthier Chef about availability for weekly meal plans, private dinners, catering, retreats, or classes in Troy, NY and nearby towns."><meta name="robots" content="noindex,nofollow"><meta property="og:site_name" content="Healthier Chef"><meta property="og:type" content="website"><meta property="og:title" content="Start an Inquiry | Healthier Chef"><meta property="og:description" content="Ask Healthier Chef about availability for weekly meal plans, private dinners, catering, retreats, or classes in Troy, NY and nearby towns."><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Start an Inquiry | Healthier Chef"><meta name="twitter:description" content="Ask Healthier Chef about availability for weekly meal plans, private dinners, catering, retreats, or classes in Troy, NY and nearby towns."><!-- /seo --></head>
+<body class="inquiry-page">
+  <a class="skip-link" href="#inquiryForm">Skip to the inquiry form</a>
+  <header class="page-header">
+    <a class="wordmark" href="index.html" aria-label="Healthier Chef home"><img class="wordmark-logo" src="assets/logo/healthier-chef-wordmark-dark.png" alt="Healthier Chef" width="820" height="98"></a>
+    <nav class="page-nav" aria-label="Primary"><a href="shop.html">Services</a><a href="index.html#regions">Areas</a><a href="faq.html">FAQ</a></nav>
+  </header>
+
+  <main class="inquiry-main" id="main">
+    <div class="inquiry-intro">
+      <p class="eyebrow">Private chef in Troy, NY</p>
+      <h1 id="inquiryTitle">Start an <em>inquiry.</em></h1>
+      <p class="inquiry-lede">Ask about availability for your town and dates. Telah replies by email with next steps and a quote. Sending this form doesn’t book anything or commit you to anything.</p>
+      <p class="inquiry-fallback" id="emailFallback" hidden>Prefer email? Write to <a data-contact-email href="#"></a>.</p>
+    </div>
+
+    <form class="inquiry-form" id="inquiryForm" novalidate aria-labelledby="inquiryTitle">
+      <div class="form-errors" id="formErrors" tabindex="-1" hidden></div>
+
+      <div class="field">
+        <label for="inquiryService">Service</label>
+        <select id="inquiryService" name="service" required aria-describedby="serviceHint serviceError">
+          <option value="">Choose a service</option>
+          <option value="weekly-meals">Weekly meal plans</option>
+          <option value="private-dinners">Private dinners</option>
+          <option value="catering">Catering</option>
+          <option value="retreats-classes">Retreats &amp; classes</option>
+          <option value="not-sure">I’m not sure yet</option>
+        </select>
+        <p class="field-hint" id="serviceHint"></p>
+        <p class="field-error" id="serviceError"></p>
+      </div>
+
+      <div class="field">
+        <label for="inquiryLocation">City and state, or ZIP code</label>
+        <input id="inquiryLocation" name="location" type="text" required maxlength="160" autocomplete="off" autocapitalize="words" enterkeyhint="next" placeholder="e.g. Troy, NY or 12180" aria-describedby="coverageResult locationError">
+        <p class="field-hint" id="coverageResult" aria-live="polite"></p>
+        <p class="field-error" id="locationError"></p>
+      </div>
+
+      <div class="field">
+        <label for="inquiryName">Your name</label>
+        <input id="inquiryName" name="name" type="text" required maxlength="120" autocomplete="name" enterkeyhint="next" aria-describedby="nameError">
+        <p class="field-error" id="nameError"></p>
+      </div>
+
+      <div class="field">
+        <label for="inquiryEmail">Email</label>
+        <input id="inquiryEmail" name="email" type="email" required maxlength="254" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="next" aria-describedby="emailHint emailError">
+        <p class="field-hint" id="emailHint">Telah replies to this address.</p>
+        <p class="field-error" id="emailError"></p>
+      </div>
+
+      <div class="field">
+        <label for="inquiryDate"><span id="dateLabel">Date or start week</span> <span class="optional">(optional)</span></label>
+        <input id="inquiryDate" name="preferredDate" type="text" maxlength="80" autocomplete="off" enterkeyhint="next" placeholder="e.g. June 14, or flexible" aria-describedby="preferredDateError">
+        <p class="field-error" id="preferredDateError"></p>
+      </div>
+
+      <div class="field">
+        <label for="inquiryParty"><span id="partyLabel">Number of people</span> <span class="optional">(optional)</span></label>
+        <input id="inquiryParty" name="partySize" type="text" maxlength="60" autocomplete="off" enterkeyhint="next" placeholder="e.g. 2, or 12 guests" aria-describedby="partySizeError">
+        <p class="field-error" id="partySizeError"></p>
+      </div>
+
+      <div class="field">
+        <label for="inquiryNotes">Anything else? <span class="optional">(optional)</span></label>
+        <textarea id="inquiryNotes" name="notes" rows="4" maxlength="1000" enterkeyhint="enter" placeholder="The occasion, dietary needs or allergies, questions" aria-describedby="notesCount notesError"></textarea>
+        <p class="field-hint" id="notesCount" aria-live="polite"></p>
+        <p class="field-error" id="notesError"></p>
+      </div>
+
+      <label class="visually-hidden-field" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+
+      <div class="form-actions">
+        <button class="button button-dark inquiry-submit" id="inquirySubmit" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <div class="form-recovery" id="formRecovery" hidden>
+          <button class="button button-dark" type="button" id="retryButton">Try again</button>
+          <button class="text-link" type="button" id="copyButton">Copy my inquiry</button>
+          <p class="inquiry-fallback" data-email-fallback hidden>Or email it to <a data-contact-email href="#"></a>.</p>
+        </div>
+      </div>
+      <noscript><p class="form-status">This form needs JavaScript to send.</p></noscript>
+    </form>
+
+    <section class="inquiry-success" id="inquirySuccess" hidden aria-labelledby="successTitle">
+      <p class="eyebrow">Inquiry received</p>
+      <h2 id="successTitle" tabindex="-1">Thank you. <em>It’s with Telah.</em></h2>
+      <p>Your reference is <strong id="successReference"></strong>. Telah will reply to <strong id="successEmail"></strong>.</p>
+      <dl class="success-summary" id="successSummary"></dl>
+      <p><a class="button button-dark" href="index.html">Back to Healthier Chef <span aria-hidden="true">↗</span></a> <a class="text-link" href="shop.html">Explore services</a></p>
+    </section>
+  </main>
+
+  <footer class="simple-footer"><nav aria-label="Footer"><a href="index.html">Home</a><a href="shop.html">Services</a><a href="blog.html">Journal</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><div class="footer-connect"><p class="footer-connect-name">Telah Quemere, CNHP, AADP <span>Holistic Chef</span></p><nav aria-label="Contact and social"><a href="tel:+16466622371">646-662-2371</a><a href="https://healthierchef.com" target="_blank" rel="noopener">Healthierchef.com</a><a href="https://www.facebook.com/search/top?q=Handmade%20Organic%20by%20Telah" target="_blank" rel="noopener">Facebook: Handmade Organic by Telah</a><a href="https://www.instagram.com/handmadeorganicbytelah/" target="_blank" rel="noopener">Instagram: @handmadeorganicbytelah</a><a href="https://www.instagram.com/selfhealingwithtelah/" target="_blank" rel="noopener">Instagram: @selfhealingwithtelah</a></nav></div><p class="health-note">Healthier Chef shares food and wellness information for general education only. It is not medical advice and is not meant to diagnose, treat, or cure any condition.</p></footer>
+  <script type="module" src="scripts/inquire.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "healthier-chef",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Healthier Chef static editorial experience",
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "check": "npm run verify && npm test"
+  }
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Site Admin</title>
+  <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="assets/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/globals.css">
+<!-- seo --><meta name="description" content="Manage the content and images used across the Healthier Chef site."><meta name="robots" content="noindex,nofollow"><meta property="og:site_name" content="Healthier Chef"><meta property="og:type" content="article"><meta property="og:title" content="Site Admin"><meta property="og:description" content="Manage the content and images used across the Healthier Chef site."><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Site Admin"><meta name="twitter:description" content="Manage the content and images used across the Healthier Chef site."><!-- /seo --></head>
+<body class="admin-page">
+  <header class="admin-header">
+    <a class="wordmark" href="index.html" aria-label="Return to Healthier Chef"><img class="wordmark-logo" src="assets/logo/healthier-chef-wordmark-light.png" alt="Healthier Chef" width="820" height="98"></a>
+    <a class="text-link" href="index.html">View site <span>↗</span></a>
+  </header>
+  <main class="admin-main">
+    <section class="admin-login" id="adminLogin" aria-labelledby="adminLoginTitle">
+      <p class="eyebrow">Site administration</p>
+      <h1 id="adminLoginTitle">Admin<br><em>sign in.</em></h1>
+      <p class="admin-login-note">Admin access uses your websim account. Sign in to websim as the site owner or a collaborator, then reload this page.</p>
+      <button class="button button-dark admin-identity-login" id="adminIdentityLogin" type="button" hidden>Continue as admin <span>↗</span></button>
+      <p class="form-message admin-status" id="loginStatus" aria-live="polite"></p>
+    </section>
+    <section class="admin-app" id="adminApp" hidden aria-labelledby="imageLibraryTitle">
+      <div class="admin-intro"><p class="eyebrow">Site administration</p><h1>Image<br><em>library.</em></h1><p>Upload a new image for any visual used across the site. Changes publish everywhere the matching image appears.</p></div>
+      <div class="admin-toolbar"><p class="form-message admin-status" id="adminStatus" aria-live="polite">Loading…</p><div class="admin-toolbar-actions"><span id="assetCount" class="admin-count" aria-live="polite"></span></div></div>
+      <section class="inquiry-admin" aria-labelledby="inquiryAdminTitle">
+        <div class="inquiry-admin-intro"><p class="eyebrow">Site administration</p><h2 id="inquiryAdminTitle">Client<br><em>inquiries.</em></h2><p>Inquiries from the public site. Each one is saved before the visitor sees “received”; the delivery line shows whether you were notified.</p><button class="text-link" id="inquiryNotify" type="button" hidden>Notify me about new inquiries <span>↗</span></button></div>
+        <p class="form-message admin-status" id="inquiryStatus" aria-live="polite"></p>
+        <details class="delivery-panel" id="deliveryPanel"><summary>Email delivery settings <span id="deliverySummary"></span></summary>
+          <form class="image-sync-form delivery-form" id="deliveryForm">
+            <p>New inquiries can also be emailed through <a href="https://resend.com" target="_blank" rel="noopener">Resend</a>. The API key is stored privately on the server and is never shown again.</p>
+            <label>Send inquiries to<input name="toEmail" type="email" autocomplete="off" required placeholder="you@example.com"></label>
+            <label>Send from (a verified sender)<input name="fromEmail" type="text" autocomplete="off" required placeholder="Healthier Chef &lt;inquiries@yourdomain.com&gt;"></label>
+            <label>Resend API key <small id="deliveryKeyHint"></small><input name="apiKey" type="password" autocomplete="new-password" placeholder="re_… (leave blank to keep the current key)"></label>
+            <div class="image-sync-actions"><button class="button button-dark" type="submit">Save settings</button><button class="button button-light" type="button" id="deliveryTest">Send a test email</button><button class="text-link" type="button" id="deliveryRetryAll">Retry undelivered</button></div>
+            <p class="form-message" id="deliveryStatus" aria-live="polite"></p>
+          </form>
+        </details>
+        <div class="inquiry-filter" role="group" aria-label="Filter inquiries"><button class="filter-pill is-active" type="button" data-inquiry-filter="open">Open</button><button class="filter-pill" type="button" data-inquiry-filter="attention">Needs attention</button><button class="filter-pill" type="button" data-inquiry-filter="archived">Archived</button><button class="filter-pill" type="button" data-inquiry-filter="test">Test records</button><button class="filter-pill" type="button" data-inquiry-filter="newsletter">Newsletter (older)</button></div>
+        <div class="inquiry-list" id="inquiryList" aria-busy="true"></div>
+      </section>
+      <section class="image-sync-panel" aria-labelledby="imageSyncTitle">
+        <div class="image-sync-intro"><p class="eyebrow">Shared image source</p><h2 id="imageSyncTitle">Google<br><em>Sheets sync.</em></h2><p>Download the asset catalog, edit the title, alt text, and image URL in Google Sheets, then paste a published CSV URL below.</p></div>
+        <form class="image-sync-form" id="imageSyncForm">
+          <label for="imageSheetUrl">Published CSV sheet URL<input id="imageSheetUrl" name="sheetUrl" type="url" inputmode="url" placeholder="https://docs.google.com/spreadsheets/..." autocomplete="url"></label>
+          <div class="image-sync-actions"><button class="button button-dark" id="saveImageSheet" type="submit">Save sheet URL <span>↗</span></button><button class="text-link" id="previewImageSheet" type="button">Preview changes</button><button class="text-link" id="syncImageSheet" type="button">Sync sheet</button><button class="text-link" id="downloadImageCsv" type="button">Download CSV</button><button class="text-link" id="disconnectImageSheet" type="button" hidden>Disconnect</button></div>
+          <p class="form-message image-sync-status" id="imageSyncStatus" aria-live="polite"></p>
+          <p class="image-sync-summary" id="imageSyncSummary" aria-live="polite"></p>
+        </form>
+      </section>
+      <h2 id="imageLibraryTitle" class="visually-hidden">Published site images</h2>
+      <section class="asset-grid" id="imageGrid" aria-label="Site images" aria-busy="true"></section>
+      <section class="experience-editor" aria-labelledby="experienceEditorTitle">
+        <div class="experience-editor-intro"><p class="eyebrow">Site administration</p><h2 id="experienceEditorTitle">Culinary<br><em>experiences.</em></h2><p>Keep the four ways to gather current without touching the page code. Edit the copy, season, image slot, display order, and publish state here.</p></div>
+        <p class="form-message admin-status" id="experienceStatus" aria-live="polite"></p>
+        <div class="experience-editor-grid" id="experienceEditorGrid" aria-busy="true"></div>
+      </section>
+      <section class="policy-editor" aria-labelledby="policyEditorTitle">
+        <div class="policy-editor-intro"><p class="eyebrow">Site administration</p><h2 id="policyEditorTitle">Policy<br><em>pages.</em></h2><p>Edit the plain-text content shown on the public Privacy Policy and Terms of Service pages. Blank lines create paragraphs; lines beginning with <code>##</code> create section headings.</p></div>
+        <p class="form-message admin-status" id="policyStatus" aria-live="polite"></p>
+        <div class="policy-editor-grid" id="policyEditorGrid" aria-busy="true"></div>
+      </section>
+      <section class="testimonial-admin" aria-labelledby="testimonialAdminTitle">
+        <div class="testimonial-admin-intro"><p class="eyebrow">Site administration</p><h2 id="testimonialAdminTitle">Client<br><em>notes.</em></h2><p>Add testimonials directly, or review notes submitted through the public site before they appear in the featured story and testimonial collection.</p></div>
+        <p class="form-message admin-status" id="testimonialAdminStatus" aria-live="polite"></p>
+        <form class="testimonial-create-card" id="testimonialCreateForm">
+          <div><p class="eyebrow">Add a testimonial</p><h3>Another note for the table.</h3></div>
+          <label>Client name<input name="authorName" type="text" maxlength="120" required></label>
+          <label>Affiliation, if applicable<input name="organization" type="text" maxlength="120"></label>
+          <label>Testimonial<textarea name="quote" rows="7" maxlength="3000" required></textarea></label>
+          <div class="testimonial-admin-actions"><label class="testimonial-published"><input name="published" type="checkbox" checked> Publish now</label><label class="testimonial-published"><input name="featured" type="checkbox"> Feature in the large story</label><button class="button button-dark" type="submit">Add testimonial ↗</button></div>
+        </form>
+        <div class="testimonial-admin-grid" id="testimonialAdminGrid" aria-busy="true"></div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="scripts/admin.js"></script>
+  <script type="module" src="scripts/testimonials.js"></script>
+  <script type="module" src="scripts/admin-inquiries.js"></script>
+</body>
+</html>

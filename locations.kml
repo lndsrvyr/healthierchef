@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Healthier Chef service locations</name>
+    <description>Towns listed by Healthier Chef, a private chef based in Troy, NY. Availability is confirmed with each inquiry.</description>
+    <Style id="healthier-chef-location">
+      <IconStyle><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/grn-blank.png</href></Icon></IconStyle>
+    </Style>
+    <Placemark>
+      <name>Troy, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners, catering.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.6918,42.7284,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Albany, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners, catering.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.7562,42.6526,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>East Greenbush, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners, catering.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.7029,42.5904,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Colonie, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners, catering.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.7698,42.7318,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Loudonville, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.7367,42.7114,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bethlehem, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.8787,42.6206,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Niskayuna, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.8804,42.8143,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Schenectady, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.9396,42.8142,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Clifton Park, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.7648,42.8926,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Country Knolls, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.804,42.9131,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Saratoga Springs, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners, retreats &amp; classes.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.7846,43.0831,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Lake George, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.7123,43.4262,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Windham, NY — Healthier Chef</name>
+      <description>Listed: private dinners, retreats &amp; classes.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-74.254,42.3076,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Catskills — Healthier Chef</name>
+      <description>Listed: private dinners, retreats &amp; classes.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-74.4,42.12,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Woodstock, NY — Healthier Chef</name>
+      <description>Listed: private dinners, retreats &amp; classes.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-74.1182,42.0409,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Rhinebeck, NY — Healthier Chef</name>
+      <description>Listed: weekly meal plans, private dinners, retreats &amp; classes.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.9176,41.9276,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Great Barrington, MA — Healthier Chef</name>
+      <description>Listed: private dinners, retreats &amp; classes.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.3647,42.1951,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Manchester, VT — Healthier Chef</name>
+      <description>Listed: private dinners, retreats &amp; classes.</description>
+      <styleUrl>#healthier-chef-location</styleUrl>
+      <Point><coordinates>-73.0723,43.1637,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>
