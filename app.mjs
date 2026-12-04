@@ -4,7 +4,7 @@ import { extname, join, resolve } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import worker from './server.js';
 
-const PORT = Number(process.env.PORT) || 3000;
+const PORT = 3000;
 const HOST = '0.0.0.0';
 const ROOT = process.cwd();
 

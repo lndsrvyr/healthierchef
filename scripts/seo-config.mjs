@@ -21,12 +21,9 @@ const areaSentence = () => AREA_GROUPS.map(group => `${group.name} (${areasIn(gr
 
 export const SITE = {
   name: 'Healthier Chef',
-  // OWNER DECISION: the approved public host (e.g. 'https://healthierchef.com').
-  // Empty = staging: every page gets <meta name="robots" content="noindex">,
-  // robots.txt disallows everything, and canonical URLs, og:url/og:image, and
-  // sitemap.xml are left out. Setting it makes the build emit all of those
-  // for that host only. (Websim also sends `x-robots-tag: noindex`.)
-  origin: '',
+  // OWNER DECISION: the approved public host (e.g. 'https://healthierchef.com'
+  // or 'https://www.healthierchef.com' if WWW canonical is preferred).
+  origin: 'https://healthierchef.com',
   // Public contact details. Empty values are omitted everywhere.
   email: CONTACT.emailConfirmed ? CONTACT.email : '',
   telephone: '+1-646-662-2371',

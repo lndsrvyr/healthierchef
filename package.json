@@ -5,9 +5,10 @@
   "description": "Healthier Chef static editorial experience",
   "type": "module",
   "scripts": {
-    "dev": "node app.mjs",
-    "start": "node app.mjs",
+    "dev": "node --no-warnings app.mjs",
+    "start": "node --no-warnings app.mjs",
     "build": "node --check app.mjs && node --check server.js",
+    "lint": "node --check app.mjs && node --check server.js",
     "verify": "node scripts/verify.mjs",
     "test": "node --test scripts/*.test.mjs",
     "check": "npm run verify && npm test"

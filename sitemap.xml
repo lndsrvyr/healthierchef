@@ -1,3 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Staging build: no approved public host (SITE.origin in scripts/seo-config.mjs). -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://healthierchef.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://healthierchef.com/inquire.html</loc><priority>0.9</priority></url>
+  <url><loc>https://healthierchef.com/services/weekly-meals.html</loc><priority>0.9</priority></url>
+  <url><loc>https://healthierchef.com/services/private-dinners.html</loc><priority>0.9</priority></url>
+  <url><loc>https://healthierchef.com/services/retreats-classes.html</loc><priority>0.9</priority></url>
+  <url><loc>https://healthierchef.com/services/catering.html</loc><priority>0.9</priority></url>
+  <url><loc>https://healthierchef.com/faq.html</loc><priority>0.8</priority></url>
+  <url><loc>https://healthierchef.com/author/telah.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/blog.html</loc><priority>0.8</priority></url>
+  <url><loc>https://healthierchef.com/blog/tag/recipes.html</loc><priority>0.6</priority></url>
+  <url><loc>https://healthierchef.com/shop.html</loc><priority>0.8</priority></url>
+  <url><loc>https://healthierchef.com/sitemap.html</loc><priority>0.3</priority></url>
+  <url><loc>https://healthierchef.com/privacy.html</loc><priority>0.2</priority></url>
+  <url><loc>https://healthierchef.com/terms.html</loc><priority>0.2</priority></url>
+  <url><loc>https://healthierchef.com/locations/albany-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/bethlehem-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/catskills-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/clifton-park-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/colonie-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/country-knolls-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/east-greenbush-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/great-barrington-ma.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/lake-george-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/loudonville-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/manchester-vt.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/niskayuna-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/rhinebeck-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/saratoga-springs-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/schenectady-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/troy-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/windham-ny.html</loc><priority>0.7</priority></url>
+  <url><loc>https://healthierchef.com/locations/woodstock-ny.html</loc><priority>0.7</priority></url>
+</urlset>

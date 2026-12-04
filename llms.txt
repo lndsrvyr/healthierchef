@@ -2,7 +2,7 @@
 
 > Holistic private chef Telah Quemere cooks gluten-free, whole-food, anti-inflammatory meals in Troy, NY: weekly meal plans delivered, in-home private chef dinners, dinner parties, catering, retreats, and classes across the Capital Region, Saratoga, the Catskills, the Hudson Valley, the Berkshires, and southern Vermont.
 
-Healthier Chef is run by Telah Quemere, based in Troy, NY. To ask about availability, use the inquiry page (/inquire.html) or call +1-646-662-2371.
+Healthier Chef is run by Telah Quemere, based in Troy, NY. To ask about availability, use the inquiry page (https://healthierchef.com/inquire.html) or call +1-646-662-2371.
 
 ## Services
 - Health-supportive weekly meal plans
@@ -51,30 +51,30 @@ Yes. Handmade Organic was the name of Telah’s service in Brooklyn; Healthier C
 No. Telah is a holistic chef and certified natural health professional, not a physician. Her cooking and writing are meant to support a healthy way of eating, not to diagnose or treat any condition. Please talk with your doctor before changing your diet to manage a health condition.
 
 ## Pages
-- [Home: services, testimonials, featured recipe](/index.html)
-- [Start an inquiry](/inquire.html)
-- [Health-supportive weekly meal plans](/services/weekly-meals.html)
-- [In-home private chef dinners & dinner parties](/services/private-dinners.html)
-- [Retreat cooking & cooking classes](/services/retreats-classes.html)
-- [Year-round catering](/services/catering.html)
-- [FAQ](/faq.html)
-- [About Telah Quemere](/author/telah.html)
-- [Journal: recipes and wellness writing](/blog.html)
-- [Private chef in Albany](/locations/albany-ny.html)
-- [Private chef in Bethlehem](/locations/bethlehem-ny.html)
-- [Private chef in The Catskills](/locations/catskills-ny.html)
-- [Private chef in Clifton Park](/locations/clifton-park-ny.html)
-- [Private chef in Colonie](/locations/colonie-ny.html)
-- [Private chef in Country Knolls](/locations/country-knolls-ny.html)
-- [Private chef in East Greenbush](/locations/east-greenbush-ny.html)
-- [Private chef in Great Barrington](/locations/great-barrington-ma.html)
-- [Private chef in Lake George](/locations/lake-george-ny.html)
-- [Private chef in Loudonville](/locations/loudonville-ny.html)
-- [Private chef in Manchester](/locations/manchester-vt.html)
-- [Private chef in Niskayuna](/locations/niskayuna-ny.html)
-- [Private chef in Rhinebeck](/locations/rhinebeck-ny.html)
-- [Private chef in Saratoga Springs](/locations/saratoga-springs-ny.html)
-- [Private chef in Schenectady](/locations/schenectady-ny.html)
-- [Private chef in Troy](/locations/troy-ny.html)
-- [Private chef in Windham](/locations/windham-ny.html)
-- [Private chef in Woodstock](/locations/woodstock-ny.html)
+- [Home: services, testimonials, featured recipe](https://healthierchef.com/)
+- [Start an inquiry](https://healthierchef.com/inquire.html)
+- [Health-supportive weekly meal plans](https://healthierchef.com/services/weekly-meals.html)
+- [In-home private chef dinners & dinner parties](https://healthierchef.com/services/private-dinners.html)
+- [Retreat cooking & cooking classes](https://healthierchef.com/services/retreats-classes.html)
+- [Year-round catering](https://healthierchef.com/services/catering.html)
+- [FAQ](https://healthierchef.com/faq.html)
+- [About Telah Quemere](https://healthierchef.com/author/telah.html)
+- [Journal: recipes and wellness writing](https://healthierchef.com/blog.html)
+- [Private chef in Albany](https://healthierchef.com/locations/albany-ny.html)
+- [Private chef in Bethlehem](https://healthierchef.com/locations/bethlehem-ny.html)
+- [Private chef in The Catskills](https://healthierchef.com/locations/catskills-ny.html)
+- [Private chef in Clifton Park](https://healthierchef.com/locations/clifton-park-ny.html)
+- [Private chef in Colonie](https://healthierchef.com/locations/colonie-ny.html)
+- [Private chef in Country Knolls](https://healthierchef.com/locations/country-knolls-ny.html)
+- [Private chef in East Greenbush](https://healthierchef.com/locations/east-greenbush-ny.html)
+- [Private chef in Great Barrington](https://healthierchef.com/locations/great-barrington-ma.html)
+- [Private chef in Lake George](https://healthierchef.com/locations/lake-george-ny.html)
+- [Private chef in Loudonville](https://healthierchef.com/locations/loudonville-ny.html)
+- [Private chef in Manchester](https://healthierchef.com/locations/manchester-vt.html)
+- [Private chef in Niskayuna](https://healthierchef.com/locations/niskayuna-ny.html)
+- [Private chef in Rhinebeck](https://healthierchef.com/locations/rhinebeck-ny.html)
+- [Private chef in Saratoga Springs](https://healthierchef.com/locations/saratoga-springs-ny.html)
+- [Private chef in Schenectady](https://healthierchef.com/locations/schenectady-ny.html)
+- [Private chef in Troy](https://healthierchef.com/locations/troy-ny.html)
+- [Private chef in Windham](https://healthierchef.com/locations/windham-ny.html)
+- [Private chef in Woodstock](https://healthierchef.com/locations/woodstock-ny.html)

@@ -12,13 +12,30 @@ const zipCache = new Map();
 
 async function lookupZip(zip) {
   if (!zipCache.has(zip)) {
-    zipCache.set(zip, fetch(`/api/coverage?zip=${encodeURIComponent(zip)}`, { headers: { accept: 'application/json' } })
-      .then(async response => {
-        const body = await response.json().catch(() => ({}));
-        if (!response.ok) throw Object.assign(new Error(body.error || 'ZIP lookup failed.'), { status: response.status });
-        return body;
-      })
-      .catch(error => { zipCache.delete(zip); throw error; }));
+    zipCache.set(zip, (async () => {
+      try {
+        const response = await fetch(`/api/coverage?zip=${encodeURIComponent(zip)}`, { headers: { accept: 'application/json' } });
+        if (response.ok) return await response.json();
+        if (response.status !== 404 && response.status !== 405) {
+          const body = await response.json().catch(() => ({}));
+          throw Object.assign(new Error(body.error || 'ZIP lookup failed.'), { status: response.status });
+        }
+      } catch (error) {
+        if (error?.status && error.status !== 404 && error.status !== 405) throw error;
+      }
+      const direct = await fetch(`https://api.zippopotam.us/us/${encodeURIComponent(zip)}`, { headers: { accept: 'application/json' } });
+      if (!direct.ok) throw Object.assign(new Error(direct.status === 404 ? 'ZIP code not found.' : 'ZIP lookup failed.'), { status: direct.status });
+      const data = await direct.json();
+      const first = data?.places?.[0];
+      if (!first) throw Object.assign(new Error('ZIP code not found.'), { status: 404 });
+      return {
+        zip,
+        place: first['place name'] || '',
+        state: first['state abbreviation'] || '',
+        lat: Number(first.latitude),
+        lon: Number(first.longitude),
+      };
+    })().catch(error => { zipCache.delete(zip); throw error; }));
   }
   return zipCache.get(zip);
 }

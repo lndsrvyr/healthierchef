@@ -1,4 +1,5 @@
 import { testimonialAttribution, testimonialCardHtml, testimonialExcerpt } from './testimonial-format.js';
+import { FORM_ENDPOINTS } from '../content/contact.js';
 
 async function readResponse(response) {
   const body = await response.json().catch(() => ({}));
@@ -30,6 +31,25 @@ export async function submitTestimonial(payload) {
     headers: { 'content-type': 'application/json' },
     body: JSON.stringify(payload),
   });
+  if ((response.status === 404 || response.status === 405) && FORM_ENDPOINTS?.testimonial) {
+    const staticResponse = await fetch(FORM_ENDPOINTS.testimonial, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({
+        authorName: payload.authorName,
+        organization: payload.organization || 'None',
+        quote: payload.quote,
+        _subject: `New Healthier Chef testimonial from ${payload.authorName}`,
+        _template: 'table',
+        _honey: payload.website || '',
+      }),
+    });
+    const body = await staticResponse.json().catch(() => ({}));
+    if (!staticResponse.ok || body.success === false || body.success === 'false') {
+      throw new Error(body.message || `The testimonial form returned HTTP ${staticResponse.status}.`);
+    }
+    return { ok: true, message: 'Thank you. Your note was sent to Telah for review.' };
+  }
   return readResponse(response);
 }
 

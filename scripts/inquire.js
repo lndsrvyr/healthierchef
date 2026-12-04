@@ -6,7 +6,7 @@
 // the server returns after the inquiry is stored. Any other outcome keeps
 // every value in place and offers a way forward.
 import { SERVICE_BY_ID, resolveService } from '../content/services.js';
-import { CONTACT } from '../content/contact.js';
+import { CONTACT, FORM_ENDPOINTS } from '../content/contact.js';
 import { AREA_BY_SLUG, areaLabel, describeCoverage, lookupCoverage } from './coverage.js';
 
 const $ = selector => document.querySelector(selector);
@@ -219,9 +219,47 @@ async function send() {
   };
   let response;
   let body = {};
+  const fallbackReference = () => {
+    const now = new Date();
+    const stamp = `${String(now.getUTCFullYear()).slice(-2)}${String(now.getUTCMonth() + 1).padStart(2, '0')}${String(now.getUTCDate()).padStart(2, '0')}`;
+    const suffix = (clientKey || newKey()).replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 5) || 'INQ01';
+    return `HC-${stamp}-${suffix}`;
+  };
   try {
     response = await fetch('/api/inquiries', { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify(payload) });
     body = await response.json().catch(() => ({}));
+    if ((response.status === 404 || response.status === 405) && FORM_ENDPOINTS?.inquiry) {
+      const reference = fallbackReference();
+      const serviceLabel = SERVICE_BY_ID[payload.service]?.name || payload.service;
+      const staticPayload = {
+        reference,
+        service: serviceLabel,
+        location: payload.location,
+        area: payload.area || 'Not a listed area',
+        name: payload.name,
+        email: payload.email,
+        preferredDate: payload.preferredDate || 'Flexible / not specified',
+        partySize: payload.partySize || 'Not specified',
+        notes: payload.notes || 'None provided',
+        _subject: `New Healthier Chef inquiry: ${serviceLabel} (${reference})`,
+        _replyto: payload.email,
+        _template: 'table',
+        _honey: payload.website || '',
+      };
+      response = await fetch(FORM_ENDPOINTS.inquiry, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', accept: 'application/json' },
+        body: JSON.stringify(staticPayload),
+      });
+      body = await response.json().catch(() => ({}));
+      if (response.ok && body.success !== false && body.success !== 'false') {
+        body = { ...body, reference };
+      } else if (body.success === false || body.success === 'false') {
+        setSending(false);
+        showFailure(body.message || 'Your inquiry could not be delivered right now. Your details are still here. Please try again.');
+        return;
+      }
+    }
   } catch {
     setSending(false);
     showFailure('Your inquiry wasn’t sent: the connection dropped. Your details are still here. Try again when you’re back online.');

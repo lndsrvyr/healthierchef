@@ -9,3 +9,13 @@ export const CONTACT = {
   email: 'hello@handmadeorganic.com',
   emailConfirmed: false,
 };
+
+// Static form endpoints used when hosting without a backend (e.g. GitHub Pages).
+// FormSubmit forwards AJAX submissions directly to telahq@gmail.com after a one-time
+// email activation. Replace with a Formspree URL (https://formspree.io/f/<id>) or
+// encrypted FormSubmit token if preferred.
+export const FORM_ENDPOINTS = {
+  inquiry: 'https://formsubmit.co/ajax/telahq@gmail.com',
+  testimonial: 'https://formsubmit.co/ajax/telahq@gmail.com',
+};
+

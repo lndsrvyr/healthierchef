@@ -1,2 +1,9 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /uploads/
+Disallow: /data/
+Disallow: /docs/
+
+Sitemap: https://healthierchef.com/sitemap.xml
