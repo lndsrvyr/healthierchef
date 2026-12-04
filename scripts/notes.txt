@@ -1,0 +1,4 @@
+This project is a deliverable demo scaffold:
+- The site is static-first and uses local JSON and localStorage for demo data.
+- Recommended production upgrades: convert to Next.js + TypeScript, import CMS (Sanity/Strapi), implement server booking endpoint (Resend/Formspree), and optimize images via an image CDN.
+- Accessibility: semantic HTML, aria labels for modal, keyboard close (Escape) can be added.
